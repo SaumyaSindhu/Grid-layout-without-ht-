@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #111;
+    width: 1500px;
+    height: 670px;
+    border-radius: 1em;
+    padding: 1em;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: "pic-1 pic-2 pic-2 pic-2"
+                         "pic-1 pic-3 pic-4 pic-5"
+    ;
+    grid-gap: 15px;
+    
+    .pic {
+        border-radius: 10px;
+        overflow: hidden;
+    } 
+
+    img {
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .pic.pic-1 {
+        grid-area: pic-1;
+    }
+
+    .pic.pic-2 {
+        grid-area: pic-2;
+    }
+
+    .pic.pic-3 {
+        grid-area: pic-3;
+    }
+
+    .pic.pic-4 {
+        grid-area: pic-4;
+    }
+
+    .pic.pic-5 {
+        grid-area: pic-5;
+    }
+}
